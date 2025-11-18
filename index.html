@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portafolio - Matías Valenzuela</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portafolio de proyectos de Matías Valenzuela, futuro Ingeniero Civil en Computación."
+  />
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+          },
+          colors: {
+            bgDark: "#020617",
+            accent: "#6366f1",         // violeta/azul
+            accentSoft: "#4f46e5",
+            cardBg: "rgba(15,23,42,0.75)"
+          },
+          boxShadow: {
+            "soft": "0 18px 45px rgba(15,23,42,0.65)",
+          }
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-bgDark text-slate-100 font-sans antialiased">
+  <!-- Fondo gradiente moderno -->
+  <div class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"></div>
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-accent/30 blur-3xl opacity-70"></div>
+    <div class="absolute bottom-[-6rem] right-[-4rem] h-80 w-80 rounded-full bg-cyan-400/25 blur-3xl opacity-70"></div>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-8">
+    <!-- NAVBAR -->
+    <header class="flex items-center justify-between gap-4 mb-8">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-2xl bg-slate-900/80 border border-slate-700 flex items-center justify-center shadow-soft">
+          <span class="text-accent font-bold text-xl">M</span>
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-semibold tracking-wide text-slate-100">
+            Matías Valenzuela
+          </h1>
+          <p class="text-xs text-slate-400">
+            Futuro Ingeniero Civil en Computación
+          </p>
+        </div>
+      </div>
+
+      <nav class="hidden sm:flex gap-5 text-xs sm:text-sm text-slate-300">
+        <a href="#sobre-mi" class="hover:text-accent transition-colors">Sobre mí</a>
+        <a href="#habilidades" class="hover:text-accent transition-colors">Habilidades</a>
+        <a href="#proyectos" class="hover:text-accent transition-colors">Proyectos</a>
+        <a href="#contacto" class="hover:text-accent transition-colors">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="mb-16 grid gap-8 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] items-center">
+      <div>
+        <p class="text-[11px] font-semibold tracking-[0.25em] text-accent/80 uppercase mb-3">
+          Portafolio • Desarrollo & Tecnología
+        </p>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+          Construyendo <span class="text-accent">soluciones reales</span>
+          con código, lógica y creatividad.
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 mb-6 max-w-xl">
+          Soy futuro Ingeniero Civil en Computación. Me interesa el desarrollo web,
+          la automatización y la creación de soluciones simples para problemas
+          reales. Este portafolio reúne algunos de mis proyectos personales y
+          académicos, que voy ampliando a medida que sigo aprendiendo.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a
+            href="#proyectos"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white text-sm font-semibold shadow-soft hover:bg-accentSoft transition"
+          >
+            Ver proyectos
+            <span class="text-xs">↘</span>
+          </a>
+          <a
+            href="#contacto"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-700 text-sm text-slate-200 hover:border-accent hover:text-accent transition"
+          >
+            Contacto
+          </a>
+        </div>
+
+        <p class="mt-4 text-xs text-slate-400">
+          Abierto a colaborar en proyectos, prácticas y trabajos freelance.
+        </p>
+      </div>
+
+      <!-- Panel lateral -->
+      <div class="space-y-3 md:space-y-4">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 backdrop-blur px-4 py-3 shadow-soft">
+          <p class="text-[11px] uppercase tracking-wide text-slate-400 mb-1">
+            Actualmente
+          </p>
+          <p class="text-xs sm:text-sm text-slate-200">
+            Estudiante de Ingeniería Civil en Computación, aprendiendo y
+            construyendo proyectos en <span class="text-accent">desarrollo web</span>,
+            <span class="text-accent">automatización</span> y
+            <span class="text-accent">simulaciones</span>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-3 py-3 text-[11px] sm:text-xs">
+            <p class="font-semibold text-slate-100 mb-1">Stack principal</p>
+            <p class="text-slate-300">
+              Python, SQL, HTML, CSS, JavaScript, TailwindCSS.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-3 py-3 text-[11px] sm:text-xs">
+            <p class="font-semibold text-slate-100 mb-1">Intereses</p>
+            <p class="text-slate-300">
+              Optimización, automatización de tareas, educación y herramientas
+              para estudiantes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="mb-14">
+      <div class="flex items-center gap-2 mb-3">
+        <div class="h-px w-7 bg-accent"></div>
+        <h3 class="text-lg sm:text-xl font-semibold text-slate-100">Sobre mí</h3>
+      </div>
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
+        Me gusta entender cómo funcionan las cosas por dentro y convertir ese
+        conocimiento en soluciones prácticas: desde pequeños scripts que automatizan
+        tareas repetitivas hasta aplicaciones y simulaciones que ayudan a tomar
+        mejores decisiones. Disfruto aprender tecnologías nuevas, trabajar en equipo
+        y dejar mis proyectos bien documentados para que otros puedan comprenderlos
+        y reutilizarlos.
+      </p>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="mb-14">
+      <div class="flex items-center gap-2 mb-4">
+        <div class="h-px w-7 bg-accent"></div>
+        <h3 class="text-lg sm:text-xl font-semibold text-slate-100">Habilidades</h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+        <!-- Lenguajes -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Lenguajes</p>
+          <p class="text-xs text-slate-300">Python, C, JavaScript</p>
+        </div>
+
+        <!-- Web -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Desarrollo web</p>
+          <p class="text-xs text-slate-300">HTML, CSS, TailwindCSS, diseño responsive</p>
+        </div>
+
+        <!-- Bases de datos -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Bases de datos</p>
+          <p class="text-xs text-slate-300">SQL, modelado ER, consultas con joins y agregaciones</p>
+        </div>
+
+        <!-- Herramientas -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Herramientas</p>
+          <p class="text-xs text-slate-300">Git, GitHub, Linux, VS Code</p>
+        </div>
+
+        <!-- Documentación -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Documentación</p>
+          <p class="text-xs text-slate-300">Markdown, LaTeX, informes técnicos</p>
+        </div>
+
+        <!-- Otras -->
+        <div
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur px-4 py-3
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <p class="font-semibold text-slate-100 mb-1.5">Otras</p>
+          <p class="text-xs text-slate-300">Automatización, simulaciones, apoyo a estudiantes</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="mb-14">
+      <div class="flex items-center gap-2 mb-4">
+        <div class="h-px w-7 bg-accent"></div>
+        <h3 class="text-lg sm:text-xl font-semibold text-slate-100">Proyectos</h3>
+      </div>
+      <p class="text-sm text-slate-300 mb-4 max-w-3xl">
+        Algunos proyectos personales y académicos. En cada uno intento aplicar buenas prácticas,
+        diseño claro y documentación suficiente para que otros puedan revisar el código y reutilizarlo.
+      </p>
+
+      <div class="grid gap-4 md:grid-cols-2">
+        <!-- Proyecto: Luna Café -->
+        <article
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur p-4 flex flex-col justify-between
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <div>
+            <h4 class="text-lg font-semibold text-slate-50 mb-1">
+              Landing Page - Luna Café
+            </h4>
+            <p class="text-xs text-slate-400 mb-3">
+              Landing page ficticia para una cafetería, enfocada en mostrar el menú,
+              el ambiente y la información de contacto. Diseño responsive, moderno
+              y pensado para usarse como plantilla base para pequeños negocios.
+            </p>
+            <p class="text-[11px] text-slate-400 mb-2">
+              <span class="font-semibold text-slate-300">Tecnologías:</span>
+              HTML, TailwindCSS
+            </p>
+          </div>
+          <div class="flex items-center justify-between mt-2 text-[11px]">
+            <div class="flex gap-3">
+              <a
+                href="https://mathicl.github.io/landing-luna-cafe/"
+                target="_blank"
+                class="text-accent hover:underline"
+              >
+                Ver sitio
+              </a>
+              <a
+                href="https://github.com/MathiCL/landing-luna-cafe"
+                target="_blank"
+                class="text-slate-300 hover:text-accent"
+              >
+                Código
+              </a>
+            </div>
+            <span class="px-2 py-1 rounded-full bg-slate-900/70 border border-slate-700">
+              2025
+            </span>
+          </div>
+        </article>
+
+        <!-- Proyecto: Script de automatización (placeholder) -->
+        <article
+          class="rounded-2xl border border-slate-800 bg-cardBg backdrop-blur p-4 flex flex-col justify-between
+                 hover:border-accent/70 hover:-translate-y-1 hover:shadow-soft transition-all duration-200"
+        >
+          <div>
+            <h4 class="text-lg font-semibold text-slate-50 mb-1">
+              Script de automatización de datos
+            </h4>
+            <p class="text-xs text-slate-400 mb-3">
+              Script en Python para procesar y ordenar datos desde archivos CSV/Excel,
+              generando salidas limpias listas para análisis. Pensado como herramienta
+              reutilizable para estudiantes o pequeños negocios.
+            </p>
+            <p class="text-[11px] text-slate-400 mb-2">
+              <span class="font-semibold text-slate-300">Tecnologías:</span>
+              Python, (Pandas opcional), CSV/Excel
+            </p>
+          </div>
+          <div class="flex items-center justify-between mt-2 text-[11px]">
+            <div class="flex gap-3">
+              <span class="text-slate-500 italic">
+                Repositorio próximamente
+              </span>
+            </div>
+            <span class="px-2 py-1 rounded-full bg-slate-900/70 border border-slate-700">
+              2025
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="mb-10">
+      <div class="flex items-center gap-2 mb-3">
+        <div class="h-px w-7 bg-accent"></div>
+        <h3 class="text-lg sm:text-xl font-semibold text-slate-100">Contacto</h3>
+      </div>
+      <p class="text-sm text-slate-300 mb-3 max-w-3xl">
+        Si te interesa colaborar en algún proyecto, proponer una idea,
+        hablar sobre prácticas o simplemente comentar algún repositorio,
+        puedes contactarme a través de:
+      </p>
+      <ul class="text-sm text-slate-300 space-y-1">
+        <li>
+          📧 Correo:
+          <a href="mailto:matiasv994@gmail.com" class="text-accent hover:underline">
+            matiasv994@gmail.com
+          </a>
+        </li>
+        <li>
+          🐙 GitHub:
+          <a
+            href="https://github.com/MathiCL"
+            target="_blank"
+            class="text-accent hover:underline"
+          >
+            github.com/MathiCL
+          </a>
+        </li>
+        <!-- Opcional: WhatsApp -->
+        
+        <li>
+          💬 WhatsApp:
+          <span class="text-slate-200">+56 9 8452 6431</span>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 pt-4 mt-6 text-[11px] text-slate-500 flex justify-between flex-wrap gap-2">
+      <span>© <span id="year"></span> Matías Valenzuela</span>
+      <span>Construido con HTML + TailwindCSS</span>
+    </footer>
+  </div>
+
+  <script>
+    // Año dinámico
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
